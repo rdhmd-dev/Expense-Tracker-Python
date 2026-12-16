@@ -47,3 +47,9 @@ python expense_tracker.py
 **Organisation:** DecodeLabs  
 **Programme:** Python Programming Internship  
 **Project:** Project 2 — Expense Tracker
+
+## Application Screenshot
+
+Here is a demonstration of the Expense Tracker running in the terminal:
+
+![Expense Tracker Demo](screenshots/expense-tracker-demo.png)
